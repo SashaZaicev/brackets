@@ -1,3 +1,4 @@
+const { it, describe } = require('node:test');
 const assert = require('assert');
 Object.freeze(assert);
 const check = require('./src/index.js');
